@@ -1,0 +1,11 @@
+baseURL = "https://yuchen.pages.dev/"
+languageCode = "zh-CN"
+defaultContentLanguage = "zh"
+title = "我的"
+theme = "PaperMod"
+timeZone = "Asia/Shanghai"
+
+[[menus.main]]
+  name = "文章"
+  url = "/posts/"
+  weight = 10
