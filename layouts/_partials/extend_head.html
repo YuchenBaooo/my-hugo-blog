@@ -1,0 +1,13 @@
+{{- if .IsHome -}}
+  {{- $bundle := resources.Get "pages/surprise.enc.json" | transform.Unmarshal -}}
+  {{- $worker := resources.Get "pages/worker.mjs" -}}
+  {{- $script := printf "%s\nexport default createWorker(%s, %s);\n" $worker.Content ($bundle.files | jsonify) ($bundle.hash | jsonify) -}}
+  {{- with resources.FromString "_worker.js" $script -}}
+    {{- .Publish -}}
+  {{- end -}}
+  {{- $include := slice "/invite" "/invite/" "/invite.js" "/invite.css" "/together" "/together/*" -}}
+  {{- $routes := jsonify (dict "version" 1 "include" $include "exclude" (slice)) -}}
+  {{- with resources.FromString "_routes.json" $routes -}}
+    {{- .Publish -}}
+  {{- end -}}
+{{- end -}}

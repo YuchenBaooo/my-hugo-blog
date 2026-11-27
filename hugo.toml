@@ -1,9 +1,16 @@
-baseURL = "https://yuchen.pages.dev/"
-languageCode = "zh-CN"
+baseURL = "/"
+locale = "zh-CN"
 defaultContentLanguage = "zh"
-title = "我的"
+title = "日常与笔记"
 theme = "PaperMod"
 timeZone = "Asia/Shanghai"
+
+[params]
+  description = "学习、项目与生活里的随手记录。"
+
+[params.homeInfoParams]
+  Title = "日常与笔记"
+  Content = "读到的、做过的、想到的，都在这里留一页。"
 
 [[menus.main]]
   name = "文章"
