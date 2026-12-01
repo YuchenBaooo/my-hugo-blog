@@ -1,0 +1,3 @@
+disableKinds = ["page", "section", "taxonomy", "term", "rss", "sitemap", "404"]
+layoutDir = "maintenance-layouts"
+staticDir = ["maintenance"]
